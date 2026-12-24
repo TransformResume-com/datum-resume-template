@@ -10,6 +10,14 @@
 
 A clean A4 CV for mechanical, design and manufacturing engineers. A narrow left column holds skills, standards and codes, certificates and languages, while the wide right column carries the profile, experience, selected projects with a one-line spec of material, load, fit and cost saved, and education. Condensed headings in steel blue-grey with one small orange accent, no photo, and it prints well in black and white.
 
+## Who this is for
+
+A clean A4 CV for mechanical, design and manufacturing engineers.
+
+## Keywords
+
+Datum resume template, Datum resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
